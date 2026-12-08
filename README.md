@@ -6,6 +6,9 @@
 
 # Laravel Package CLI
 
+> [!WARNING]
+> **Abandoned.** laravel-package-cli is replaced by **[laravel-package-rust](https://github.com/jeffersongoncalves/laravel-package-rust)**: the same `laravel-package` command as one native `laravel-package.exe`, no PHP needed, with the same options and byte-identical generated files. Install it with `scoop bucket add laravel-package-rust https://github.com/jeffersongoncalves/laravel-package-rust` then `scoop install laravel-package-rust`, or download it from its [releases](https://github.com/jeffersongoncalves/laravel-package-rust/releases). Run `composer global remove jeffersongoncalves/laravel-package-cli` first so the two `laravel-package` commands don't clash. This repository is archived and gets no more updates.
+
 Scaffold new open-source Laravel packages with git already configured, built with [Laravel Zero](https://laravel-zero.com/). Fully non-interactive — every input is an argument or a flag, so it's meant to be driven by an AI agent (e.g. Claude Code's `laravel-package-creator` skill) as much as by a human.
 
 <p align="center">

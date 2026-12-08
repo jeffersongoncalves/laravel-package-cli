@@ -4,6 +4,7 @@
     "keywords": ["laravel", "cli", "laravel-zero", "laravel-package", "scaffold", "spatie", "devtools"],
     "homepage": "https://github.com/jeffersongoncalves/laravel-package-cli",
     "type": "project",
+    "abandoned": true,
     "license": "MIT",
     "authors": [
         {
